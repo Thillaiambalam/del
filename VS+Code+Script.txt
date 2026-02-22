@@ -1,0 +1,12 @@
+debugging git
+🌐 Java Web App Debugging
+GitHub Repository: https://github.com/j2eeexpert2015/SampleWebAppl.git
+This repository contains a sample JSP/Servlet-based Java web application used for web debugging scenarios.
+
+🌱 Spring Boot Debugging
+GitHub Repository: https://github.com/j2eeexpert2015/springbootdebug.git
+Includes a complete Spring Boot project for demonstrating real-world debugging techniques with Spring Boot applications.
+
+🧩 Debugging Microservices
+GitHub Repository: https://github.com/j2eeexpert2015/multiple-spring-boot-micoservices.git
+This repository includes multiple Spring Boot microservices to demonstrate inter-service debugging and more advanced scenarios.
